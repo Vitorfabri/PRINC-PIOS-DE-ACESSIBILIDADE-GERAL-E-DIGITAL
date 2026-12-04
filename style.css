@@ -1,0 +1,302 @@
+/* cores da página (se quiser mudar o visual, mexe aqui) */
+:root {
+  --fundo: #f4f6fa;
+  --caixa: #ffffff;
+  --texto: #222222;
+  --cor-principal: #1d4ed8;
+  --cor-clara: #dbe5ff;
+  --borda: #d0d6e2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+a {
+  color: var(--cor-principal);
+}
+
+/* mostra um contorno quando navega com o teclado */
+a:focus, button:focus {
+  outline: 3px solid orange;
+  outline-offset: 2px;
+}
+
+/* link "pular para o conteúdo", só aparece com o Tab */
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: black;
+  color: white;
+  padding: 10px 15px;
+}
+
+.skip:focus {
+  left: 0;
+}
+
+/* barra dos botões de acessibilidade */
+.toolbar {
+  background: #1f2937;
+  color: white;
+  padding: 10px 0;
+}
+
+.toolbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.toolbar-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.toolbar button {
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  background: var(--cor-clara);
+}
+
+/* botão fica amarelo quando está ligado */
+.toolbar button[aria-pressed="true"] {
+  background: #fbbf24;
+}
+
+/* cabeçalho */
+.hero {
+  background: var(--cor-principal);
+  color: white;
+  padding: 40px 0;
+}
+
+.tag {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 2.2rem;
+}
+
+.lead {
+  margin: 0 0 20px;
+  font-size: 1.1rem;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu a {
+  display: block;
+  background: white;
+  color: var(--cor-principal);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  background: var(--cor-clara);
+}
+
+/* seções */
+main {
+  padding: 30px 0;
+}
+
+section {
+  background: var(--caixa);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--cor-principal);
+  border-bottom: 2px solid var(--cor-clara);
+  padding-bottom: 8px;
+}
+
+h3 {
+  margin-bottom: 5px;
+}
+
+/* fotos */
+.foto {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto 15px;
+}
+
+/* cards da parte de importância */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--cor-principal);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  margin: 0;
+}
+
+.fontes {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- alto contraste ---------- */
+body.alto-contraste {
+  background: black;
+  color: white;
+}
+
+body.alto-contraste a {
+  color: cyan;
+}
+
+body.alto-contraste .hero,
+body.alto-contraste footer,
+body.alto-contraste .toolbar {
+  background: black;
+  border-bottom: 2px solid white;
+}
+
+body.alto-contraste section,
+body.alto-contraste .card {
+  background: black;
+  border-color: white;
+}
+
+body.alto-contraste h2 {
+  color: yellow;
+  border-color: white;
+}
+
+body.alto-contraste .menu a {
+  background: black;
+  color: yellow;
+  border: 2px solid yellow;
+}
+
+/* ---------- leitura fácil ---------- */
+body.leitura {
+  font-family: Verdana, sans-serif;
+  line-height: 2;
+  letter-spacing: 1px;
+  word-spacing: 3px;
+}
+
+/* ---------- responsivo ---------- */
+
+/* tablet */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+}
+
+/* celular */
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 25px 0;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .toolbar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  section {
+    padding: 18px;
+  }
+}
+
+/* monitor grande */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+}
