@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade Geral e Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- botões de acessibilidade -->
+  <div class="toolbar">
+    <div class="container toolbar-inner">
+      <span class="toolbar-title">Ajustes:</span>
+      <div class="toolbar-buttons">
+        <button id="fonte-menos" type="button" aria-label="Diminuir fonte">A−</button>
+        <button id="fonte-reset" type="button" aria-label="Fonte normal">A</button>
+        <button id="fonte-mais" type="button" aria-label="Aumentar fonte">A+</button>
+        <button id="contraste" type="button" aria-pressed="false">Alto contraste</button>
+        <button id="leitura" type="button" aria-pressed="false">Leitura fácil</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="tag">Trabalho de Interfaces</p>
+      <h1>Acessibilidade Geral e Digital</h1>
+      <p class="lead">Todo mundo tem o direito de usar os lugares e as tecnologias do mesmo jeito.</p>
+      <nav>
+        <ul class="menu">
+          <li><a href="#geral">Acessibilidade Geral</a></li>
+          <li><a href="#digital">Acessibilidade Digital</a></li>
+          <li><a href="#importancia">Importância</a></li>
+          <li><a href="#fontes">Fontes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+
+    <section id="geral">
+      <h2>Acessibilidade Geral</h2>
+      <p>Acessibilidade é fazer com que qualquer pessoa consiga usar um lugar, um serviço ou um produto sem precisar de ajuda. Ela não serve só para quem tem deficiência: idosos, gestantes, crianças e quem quebrou a perna também precisam.</p>
+      <p>No Brasil, a Lei Brasileira de Inclusão (Lei 13.146/2015) diz que isso é um direito e que as barreiras precisam ser eliminadas, sejam elas em prédios, no transporte, na comunicação ou no jeito como as pessoas tratam umas às outras.</p>
+      <h3>Alguns exemplos</h3>
+      <ul>
+        <li>Rampas e elevadores</li>
+        <li>Piso tátil para pessoas cegas</li>
+        <li>Vagas reservadas e banheiros adaptados</li>
+        <li>Intérprete de Libras e legendas em vídeos</li>
+      </ul>
+    </section>
+
+    <section id="digital">
+      <h2>Acessibilidade Digital</h2>
+      <p>É a mesma ideia, só que para sites, aplicativos e sistemas. Uma pessoa cega usa um leitor de tela, quem não consegue usar o mouse navega só pelo teclado, e quem tem baixa visão precisa aumentar a letra ou usar mais contraste. O site tem que funcionar para todos eles.</p>
+      <p>O W3C criou as diretrizes WCAG, que se baseiam em 4 princípios:</p>
+      <ul>
+        <li><strong>Perceptível:</strong> dá para ver ou ouvir a informação (texto nas imagens, bom contraste, legenda).</li>
+        <li><strong>Operável:</strong> dá para usar tudo com o teclado.</li>
+        <li><strong>Compreensível:</strong> o texto é claro e o site se comporta do jeito que a pessoa espera.</li>
+        <li><strong>Robusto:</strong> o código funciona com tecnologias de apoio, como leitores de tela.</li>
+      </ul>
+      <p>Aqui no Brasil também existe o eMAG, que é o modelo de acessibilidade usado nos sites do governo.</p>
+    </section>
+
+    <section id="importancia">
+      <h2>Por que isso importa no desenvolvimento</h2>
+      <p>Quem desenvolve uma interface decide, sem perceber, quem vai conseguir usar e quem vai ficar de fora. É bem mais fácil pensar nisso desde o começo do que ter que consertar tudo depois.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Mais gente consegue usar</h3>
+          <p>Um site acessível funciona para mais pessoas, e isso inclui quem está no celular, no sol ou com a internet ruim.</p>
+        </article>
+        <article class="card">
+          <h3>Código melhor</h3>
+          <p>Usar as tags certas do HTML e pensar no teclado deixa o site mais organizado e fácil de manter.</p>
+        </article>
+        <article class="card">
+          <h3>É exigido por lei</h3>
+          <p>Órgãos públicos e empresas precisam seguir regras de acessibilidade, então não é só um detalhe.</p>
+        </article>
+      </div>
+      <h3>Minha opinião</h3>
+      <p>Depois de fazer este trabalho, percebi que muita gente nem pensa nisso porque não sente a dificuldade. Acho que quem programa devia testar o próprio site só com o teclado pelo menos uma vez.</p>
+    </section>
+
+    <section id="fontes">
+      <h2>Fontes pesquisadas</h2>
+      <ul class="fontes">
+        <li>W3C WAI. Introduction to Web Accessibility. <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/" target="_blank" rel="noopener">w3.org/WAI/fundamentals/accessibility-intro</a></li>
+        <li>W3C. WCAG 2.2. <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">w3.org/TR/WCAG22</a></li>
